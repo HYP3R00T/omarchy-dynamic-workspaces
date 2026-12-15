@@ -14,7 +14,7 @@ The installed plugin ID is `hyperoot.workspaces`. Installing it does not alter y
 dofile(os.getenv("HOME") .. "/.config/omarchy/plugins/hyperoot.workspaces/backend.lua")
 ```
 
-Bind the desired actions using `o.step_dynamic_workspace`, `o.focus_dynamic_workspace_index`, `o.move_dynamic_workspace_index`, and `o.cycle_workspace_layout`. Optionally add the widget with `omarchy bar put hyperoot.workspaces --section left`. Reload Hyprland and check `hyprctl configerrors` after editing bindings.
+The plugin does not assign keyboard shortcuts. Configure your own bindings using `o.step_dynamic_workspace`, `o.focus_dynamic_workspace_index`, `o.move_dynamic_workspace_index`, and `o.cycle_workspace_layout`. Optionally add the widget with `omarchy bar put hyperoot.workspaces --section left`. Reload Hyprland and check `hyprctl configerrors` after editing bindings.
 
 The plugin depends on Omarchy's Hyprland Lua configuration and bar widget API. Its workspace behavior was tested against Omarchy 4.6.0-1 and Hyprland 0.57.2; verify compatibility after updates. Installing the plugin runs its QML in the Omarchy shell. Review the source before installing it.
 
